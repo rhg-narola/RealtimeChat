@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <!-- Custom colors for chat app -->
+    <color name="green_sent_status">#4CAF50</color>
+    <color name="gray_pending_status">#BDBDBD</color>
+</resources>
